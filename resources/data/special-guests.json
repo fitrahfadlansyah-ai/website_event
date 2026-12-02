@@ -1,0 +1,413 @@
+{
+  "_meta": {
+    "note": "Profil bintang tamu bersifat template yang aman untuk diedit. Perbarui field bio, sesi, dan aktivitas dengan data resmi panitia sebelum dipublikasikan.",
+    "event": {
+      "name": "GAME EXPO",
+      "edition": "2026",
+      "date": "16-18 JAN 2026",
+      "location": "GAME EXPO ARENA - JAKARTA"
+    }
+  },
+  "guests": [
+    {
+      "slug": "windah-basudara",
+      "name": "Windah Basudara",
+      "handle": "Brolo",
+      "instagram": "windahbasudara",
+      "role": "Content Creator & Esports Commentator",
+      "known_for": "Dota 2 Highlights & Live Commentary",
+      "tag": "KEYNOTE",
+      "accent": "#6366F1",
+      "featured_at": "2026-01-16",
+      "image": "images/guests/windah-basudara.jpg",
+      "short_bio": "Guest star yang dikenal lewat kanal YouTube bertema highlights dan komentar esports.",
+      "bio": "Dikenal lewat kanal YouTube bertema highlights, reaksi gameplay, dan commentary langsung. Di Game Expo ia membawa sesi kunci bertema perjalanan kreator dan sesi tanya jawab bersama penonton.",
+      "sessions": [
+        {
+          "time": "13:00 - 14:00",
+          "title": "Opening Keynote: Cerita di Balik Komentator",
+          "stage": "Main Stage"
+        },
+        {
+          "time": "18:30 - 19:15",
+          "title": "Live Commentary dan Tanya Jawab",
+          "stage": "Esports Arena"
+        }
+      ],
+      "activities": [
+        {
+          "label": "Meet & Greet",
+          "detail": "Sesi singkat di Photo Booth Tamu, 16 Jan pukul 16.00 WIB."
+        },
+        {
+          "label": "Tanda Tangan",
+          "detail": "Paket eksklusif untuk 100 peserta pertama pemilik tiket Gold."
+        },
+        {
+          "label": "Live Watch Party",
+          "detail": "Komentar langsung laga final VALORANT bersama penonton."
+        }
+      ]
+    },
+    {
+      "slug": "miawaug",
+      "name": "MiawAug",
+      "handle": "MiawAug",
+      "instagram": "miawaug",
+      "role": "Content Creator & Live Streamer",
+      "known_for": "Horror Gaming & GTA V Series",
+      "tag": "FEATURED",
+      "accent": "#EC4899",
+      "featured_at": "2026-01-15",
+      "image": "images/guests/miawaug.jpg",
+      "short_bio": "Kreator gaming dengan audiens luas dari konten horor, challenge, dan seri GTA.",
+      "bio": "Membangun nama lewat konten horor, challenge, dan seri bermain GTA. Gaya host-nya yang hangat membuat interaksi bersama penonton terasa dekat, dan ia akan tampil live di stan.",
+      "sessions": [
+        {
+          "time": "15:00 - 15:45",
+          "title": "Cerita di Balik Konten Horor",
+          "stage": "Creator Lounge"
+        },
+        {
+          "time": "20:00 - 21:00",
+          "title": "Live Gaming Session",
+          "stage": "Streaming Booth"
+        }
+      ],
+      "activities": [
+        {
+          "label": "Meet & Greet",
+          "detail": "Temu tamu pada hari kedua, 17 Jan pukul 14.00 WIB."
+        },
+        {
+          "label": "Tanda Tangan",
+          "detail": "Tanda tangan pada merchandise resmi Game Expo."
+        },
+        {
+          "label": "Photo Booth",
+          "detail": "Berpose bersama latar backdrop komik Game Expo."
+        }
+      ]
+    },
+    {
+      "slug": "deankt",
+      "name": "DeanKT",
+      "handle": "DeanKT",
+      "instagram": "aldeantg",
+      "role": "Content Creator & Game Analyst",
+      "known_for": "Gameplay Videos & Strategy Breakdown",
+      "tag": "FEATURED",
+      "accent": "#FB923C",
+      "featured_at": "2026-01-14",
+      "image": "images/guests/deankt.jpg",
+      "short_bio": "Kreator dan analis yang dikenal lewat breakdown strategi gameplay yang runtut.",
+      "bio": "Known karena menjelaskan strategi game dengan runtut dan mudah dipahami. Sesi onstage-nya membedah satu laga final dari tournament Game Expo.",
+      "sessions": [
+        {
+          "time": "14:30 - 15:15",
+          "title": "Membaca Strategi: Analisis Final",
+          "stage": "Esports Arena"
+        },
+        {
+          "time": "17:00 - 17:45",
+          "title": "Tips Naik Rank untuk Pemain Pemula",
+          "stage": "Creator Lounge"
+        }
+      ],
+      "activities": [
+        {
+          "label": "Meet & Greet",
+          "detail": "Temu di area panggung, 16 Jan pukul 13.00 WIB."
+        },
+        {
+          "label": "Tanda Tangan",
+          "detail": "Tanda tangan di merch booth tiap akhir pekan event."
+        },
+        {
+          "label": "Co-Play Challenge",
+          "detail": "Challenge bersama penonton dengan hadiah merchandise."
+        }
+      ]
+    },
+    {
+      "slug": "lutfi-halimawan",
+      "name": "Lutfi Halimawan",
+      "handle": "Lutfi Halimawan",
+      "instagram": "luthfihalimawan",
+      "role": "Streamer & Content Creator",
+      "known_for": "Live Streaming & Variety Gaming",
+      "tag": "FEATURED",
+      "accent": "#14B8A6",
+      "featured_at": "2026-01-13",
+      "image": "images/guests/lutfi-halimawan.jpg",
+      "short_bio": "Streamer dengan gaya host yang hangat dan suka membawa audience ikut bermain.",
+      "bio": "Dikenal sebagai host yang hangat dan energik. Sesi livestream-nya biasanya berubah menjadi mini game show, dan di Expo ia menjalankan on-stage gaming show dengan hadiah merchandise.",
+      "sessions": [
+        {
+          "time": "11:30 - 12:15",
+          "title": "Game Show: Tantangan Penonton",
+          "stage": "Main Stage"
+        },
+        {
+          "time": "19:30 - 20:30",
+          "title": "Live Stream Marathon",
+          "stage": "Streaming Booth"
+        }
+      ],
+      "activities": [
+        {
+          "label": "Meet & Greet",
+          "detail": "Sapaan tamu pada 16 dan 17 Jan, masing-masing satu jam."
+        },
+        {
+          "label": "Tanda Tangan",
+          "detail": "Autograph pada stiker dan lanyard signature series."
+        },
+        {
+          "label": "Giveaway",
+          "detail": "Giveaway hamper gaming pada penghulu Jury."
+        }
+      ]
+    },
+    {
+      "slug": "ade-setiawan",
+      "name": "Ade Setiawan",
+      "handle": "Ade Setiawan",
+      "instagram": "set1awanade",
+      "role": "Content Creator & Community Builder",
+      "known_for": "Community Content & Event Coverage",
+      "tag": "FEATURED",
+      "accent": "#A3E635",
+      "featured_at": "2026-01-12",
+      "image": "images/guests/ade-setiawan.jpg",
+      "short_bio": "Kreator yang rutin meliput komunitas dan turnamen game lokal.",
+      "bio": "Rutin meliput komunitas dan kompetisi game lokal. Kontennya dikenal sebagai dokumentasi yang hangat dari komunitas dan kreator lainnya, dan ia memandu sesi tentang membangun konten beridentitas.",
+      "sessions": [
+        {
+          "time": "12:30 - 13:15",
+          "title": "Membangun Konten yang Punya Identitas",
+          "stage": "Creator Lounge"
+        },
+        {
+          "time": "16:00 - 16:45",
+          "title": "Panel: Komunitas Kreator Indonesia",
+          "stage": "Main Stage"
+        }
+      ],
+      "activities": [
+        {
+          "label": "Meet & Greet",
+          "detail": "Temu di Creator Lounge, 17 Jan pukul 11.00 WIB."
+        },
+        {
+          "label": "Tanda Tangan",
+          "detail": "Tanda tangan pada poster eksklusif edisi 2026."
+        },
+        {
+          "label": "Community Meetup",
+          "detail": "Diskusi terbuka dengan kreator danInitializer komunitas."
+        }
+      ]
+    },
+    {
+      "slug": "aninditha",
+      "name": "Aninditha",
+      "handle": "Anin",
+      "instagram": "aanin.dithaa",
+      "role": "Content Creator & Variety Gaming Host",
+      "known_for": "Variety Gaming & Casual Sessions",
+      "tag": "FEATURED",
+      "accent": "#F472B6",
+      "featured_at": "2026-01-11",
+      "image": "images/guests/aninditha.jpg",
+      "short_bio": "Host variety gaming dengan gaya santai yang mudah membuat penonton ikut tertawa.",
+      "bio": "Dikenal lewat sesi variety gaming yang ringan, penuh humor, dan mudah diikuti penonton dari berbagai latar belakang. Di Expo ia memandu sesi co-op play bersama guest lain.",
+      "sessions": [
+        {
+          "time": "15:30 - 16:15",
+          "title": "Co-op Play Session Bareng Guest Star",
+          "stage": "Streaming Booth"
+        },
+        {
+          "time": "18:00 - 18:30",
+          "title": "Interaksi Tamu: Tanya Jawab Seru",
+          "stage": "Creator Lounge"
+        }
+      ],
+      "activities": [
+        {
+          "label": "Meet & Greet",
+          "detail": "Sapaan singkat pada 16 Jan setelah sesi co-op play."
+        },
+        {
+          "label": "Tanda Tangan",
+          "detail": "Tanda tangan pada photocard signature edition."
+        },
+        {
+          "label": "Photo Challenge",
+          "detail": "Challenge foto bersama dengan maskot Game Expo."
+        }
+      ]
+    },
+    {
+      "slug": "nastasia-adeline",
+      "name": "Nastasia Adeline",
+      "handle": "Nastasia Adeline",
+      "instagram": "nastasiadeline",
+      "role": "Content Creator & Mobile Gaming Host",
+      "known_for": "Mobile Legends Highlights & Commentary",
+      "tag": "FEATURED",
+      "accent": "#FACC15",
+      "featured_at": "2026-01-10",
+      "image": "images/guests/nastasia-adeline.jpg",
+      "short_bio": "Host mobile gaming yang dikenal lewat highlights dan analisis cepat.",
+      "bio": "Dikenal lewat konten highlights mobile gaming dan analisis cepat yang mudah dipahami penonton. Ia membawakan sesi break-down laga Mobile Legends Champions League.",
+      "sessions": [
+        {
+          "time": "14:00 - 14:45",
+          "title": "Breakdown Laga MLBB Champions League",
+          "stage": "Esports Arena"
+        },
+        {
+          "time": "17:30 - 18:00",
+          "title": "Kisah Perjalanan Kompetisi Online",
+          "stage": "Creator Lounge"
+        }
+      ],
+      "activities": [
+        {
+          "label": "Meet & Greet",
+          "detail": "Temu di stan Mobile Legends pada 16 dan 17 Jan."
+        },
+        {
+          "label": "Tanda Tangan",
+          "detail": "Tanda tangan pada poster edisi peranin dalam attendees."
+        },
+        {
+          "label": "Booth Visit",
+          "detail": "Kunjungan stan game mobile dan giveaway set merchandise."
+        }
+      ]
+    },
+    {
+      "slug": "reza-arab",
+      "name": "Reza Arab",
+      "handle": "YB",
+      "instagram": "ybrap",
+      "role": "Creator & Lifestyle Personality",
+      "known_for": "Content Creation & Streetwear Culture",
+      "tag": "FEATURED",
+      "accent": "#38BDF8",
+      "featured_at": "2026-01-09",
+      "image": "images/guests/reza-arab-yb.jpg",
+      "short_bio": "Karakter khas YB yang membawa budaya streetwear ke dalam konten game event.",
+      "bio": "Dikenal lewat karakter YB yang ikonik dan gaya streetwear yang menjadi tanda tangannya. Kombinasi humor dan visual bold-nya cocok dengan onstage Game Expo.",
+      "sessions": [
+        {
+          "time": "16:45 - 17:30",
+          "title": "Host: Merancang Karakter Konten",
+          "stage": "Main Stage"
+        },
+        {
+          "time": "19:00 - 19:45",
+          "title": "Showcase Merchandise Limited Edition",
+          "stage": "Merch Stage"
+        }
+      ],
+      "activities": [
+        {
+          "label": "Meet & Greet",
+          "detail": "Temu di area merch booth, 17 Jan pukul 16.00 WIB."
+        },
+        {
+          "label": "Tanda Tangan",
+          "detail": "Tanda tangan pada hoodie dan topi edisi YB."
+        },
+        {
+          "label": "Costume Photo",
+          "detail": "Sesi foto kostum dengan latar backdrop Game Expo."
+        }
+      ]
+    },
+    {
+      "slug": "nanda-rizana",
+      "name": "Nanda Rizana",
+      "handle": "Aestriskk",
+      "instagram": "asteriskk6",
+      "role": "Streamer & Interactive Host",
+      "known_for": "Interactive Streaming & Community Sessions",
+      "tag": "FEATURED",
+      "accent": "#8B5CF6",
+      "featured_at": "2026-01-08",
+      "image": "images/guests/nanda-rizana-aestriskk.jpg",
+      "short_bio": "Streamer dengan segmen interaktif yang membuat penonton merasa jadi bagian acara.",
+      "bio": "Dikenal lewat segmen streaming interaktif yang membuat penonton merasa ikut menentukan jalannya acara. Di Expo ia menjalankan live session dengan format viewer vote dan quiz cepat.",
+      "sessions": [
+        {
+          "time": "13:30 - 14:15",
+          "title": "Live Interactive: Viewer Vote Challenge",
+          "stage": "Streaming Booth"
+        },
+        {
+          "time": "18:45 - 19:30",
+          "title": "Quiz Cepat dan Mini Tournament",
+          "stage": "Creator Lounge"
+        }
+      ],
+      "activities": [
+        {
+          "label": "Meet & Greet",
+          "detail": "Temu tamu pada 16 Jan setelah sesi live pertama."
+        },
+        {
+          "label": "Tanda Tangan",
+          "detail": "Autograph pada poster Aestriskk series."
+        },
+        {
+          "label": "Community Quiz",
+          "detail": "Kuis komunitas dengan hadiah merchandise dan tiket VIP."
+        }
+      ]
+    },
+    {
+      "slug": "kevin-susanto",
+      "name": "Kevin Susanto",
+      "handle": "xxcurate",
+      "instagram": "xccuratevlr",
+      "role": "Content Creator & Speedrunner",
+      "known_for": "Speedrun Highlights & Challenge Runs",
+      "tag": "FEATURED",
+      "accent": "#EF4444",
+      "featured_at": "2026-01-07",
+      "image": "images/guests/kevin-susanto-xxcurate.jpg",
+      "short_bio": "Kreator challenge run yang terkenal dengan solusi unconventional saat bermain.",
+      "bio": "Dikenal lewat challenge run dan speedrun highlight dengan solusi yang tidak terduga. Ia akan membagikan cerita di balik proses latihan dan menjalankan on-stage attempt time attack.",
+      "sessions": [
+        {
+          "time": "11:00 - 11:45",
+          "title": "Speedrun 101: Latihan dan Strategi",
+          "stage": "Creator Lounge"
+        },
+        {
+          "time": "15:45 - 16:30",
+          "title": "On-stage Attempt Time Attack",
+          "stage": "Main Stage"
+        }
+      ],
+      "activities": [
+        {
+          "label": "Meet & Greet",
+          "detail": "Temu di area panggung, 16 dan 17 Jan setelah sesi onstage."
+        },
+        {
+          "label": "Tanda Tangan",
+          "detail": "Tanda tangan pada sticker pack signature xxcurate."
+        },
+        {
+          "label": "Co-op Run",
+          "detail": "Ber attempting run bareng penonton pilihan."
+        }
+      ]
+    }
+  ]
+}

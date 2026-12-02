@@ -1,0 +1,250 @@
+{
+  "valorant": {
+    "slug": "valorant",
+    "name": "Valorant",
+    "short_name": "VALORANT",
+    "icon": "V",
+    "image": "images/games/valorant.png",
+    "image_alt": "Ilustrasi karakter VALORANT",
+    "category": "Tactical FPS",
+    "genre": "5v5 Tactical FPS",
+    "format": "5v5 · FPS",
+    "card_description": "Turnamen 5v5 dengan bracket ketat dan pengalaman kompetitif yang menuntut strategi presisi.",
+    "overview": "VALORANT adalah tactical shooter 5v5 yang memadukan ketepatan tembak-menembak dengan kemampuan agen unik. Setiap ronde meminta tim untuk mengambil keputusan cepat, mengatur spike, dan membaca pola lawan sebelum keputusan penentu diambil.",
+    "match_format": "Format best of 3 pada tahap grup dan best of 5 pada semifinal hingga final. Satu map berlangsung hingga best of 25 ronde dengan pergantian sisi saat waktu mencapai 12 menit 30 detik. Jika seri, VALORANT memasuki overtime hingga ada tim yang memperoleh selisih dua ronde.",
+    "bracket": "Pendaftaran dibatasi 16 tim. Tahap play-in menentukan delapan tim yang lolos, disusuri quarterfinal, semifinal, dan grand final. Tim yang kalah pada babak knockout langsung keluar, sedangkan tim yang lolos dari play-in tetap berebut tempat di semifinal.",
+    "rules": [
+      {
+        "title": "Susunan Tim",
+        "description": "Setiap tim mendaftarkan 5 pemain utama dan maksimal 1 pemain cadangan. Seluruh akun harus tersedia dan memenuhi ketentuan eligibilitas tournament."
+      },
+      {
+        "title": "Aturan Main",
+        "description": "Ronde dimulai setelah kedua tim siap. Tim yang memasang spike wajib mencoba menyelesaikan defuse atau menjaga kondisi plant sampai ronde selesai. Penyerahan tidak diperbolehkan."
+      },
+      {
+        "title": "Keadilan",
+        "description": "Voice chat tim diperbolehkan. Manipulasi skor, berbagi akun, penggunaan cheat, dan campur tangan dari luar akan menyebabkan diskualifikasi."
+      },
+      {
+        "title": "Ketidakhadiran",
+        "description": "Check-in maksimal 15 menit sebelum jadwal. Tim yang gagal hadir ditandai no-show dan langsung dinyatakan kalah dengan skor 0–2."
+      }
+    ],
+    "operations": [
+      {
+        "label": "Format Tim",
+        "value": "5 pemain + 1 cadangan per tim"
+      },
+      {
+        "label": "Estimasi Durasi",
+        "value": "5–7 jam: grup, playoffs, dan final"
+      },
+      {
+        "label": "Registrasi Tamu",
+        "value": "Formulir tamu → validasi admin → tiket QR"
+      },
+      {
+        "label": "Check-in QR",
+        "value": "Scan di meja registrasi 60–90 menit sebelum match"
+      }
+    ],
+    "event": {
+      "name": "Valorant Night Cup 2026",
+      "date": "Jadwal default: Sabtu, 10.00 WIB",
+      "venue": "Game Expo Arena, Jakarta / Online",
+      "status": "Jadwal default",
+      "capacity": "100 peserta",
+      "registration": "Ditutup H-1 pukul 23.59 WIB",
+      "description": "Turnamen contoh yang otomatis memakai jadwal, venue, dan kapasitas terbaru dari tabel events ketika data tersedia.",
+      "source": "fallback",
+      "url": null
+    }
+  },
+  "mobile-legends": {
+    "slug": "mobile-legends",
+    "name": "Mobile Legends",
+    "short_name": "MLBB",
+    "icon": "ML",
+    "image": "images/games/mobile-legends.jpg",
+    "image_alt": "Ilustrasi hero Mobile Legends",
+    "category": "MOBA",
+    "genre": "5v5 MOBA",
+    "format": "5v5 · MOBA",
+    "card_description": "Format bracket cepat untuk pertarungan tim yang dinamis dan penuh keputusan strategis.",
+    "overview": "Mobile Legends: Bang Bang adalah MOBA 5v5 yang menguji pengelolaan lane, tempo objektif, dan reading lawan. Tim harus memilih waktu push, menjaga Lord, serta mengontrol area untuk membangun keunggulan.",
+    "match_format": "Seri best of 3 pada play-in dan group stage, lalu best of 5 pada bracket elimination. Setiap game berjalan sekitar 10–20 menit dengan draft ban dan pick sebelum karakter dikunci.",
+    "bracket": "16 tim masuk ke group stage dengan sistem double elimination. Tim yang kalah pada upper bracket memiliki kesempatan melompat ke final, sedangkan lower bracket menggunakan match best of 3.",
+    "rules": [
+      {
+        "title": "Susunan Tim",
+        "description": "5 pemain wajib dengan formasi core yang konsisten. Maksimal 2 cadangan boleh didaftarkan, tetapi pergantian hanya dilakukan sebelum cek-in final."
+      },
+      {
+        "title": "Aturan Main",
+        "description": "Mode rank casual dengan patch dan server yang ditentukan panitia. Ban dan pick mengikuti urutan draft resmi dan tidak boleh diubah setelah pick."
+      },
+      {
+        "title": "Keadilan",
+        "description": "Pemain dilarang memakai aplikasi bantuan, emulator yang tidak diizinkan, exploit, dan griefing. Pelanggaran dapat menyebabkan diskualifikasi."
+      },
+      {
+        "title": "Ketidakhadiran",
+        "description": "Check-in harus selesai paling lambat 20 menit sebelum jadwal. Tim yang belum check-in tidak boleh memulai dan berisiko kalah tanpa bertanding."
+      }
+    ],
+    "operations": [
+      {
+        "label": "Format Tim",
+        "value": "5 pemain + 2 cadangan per tim"
+      },
+      {
+        "label": "Estimasi Durasi",
+        "value": "6–8 jam: play-in, grup, dan final"
+      },
+      {
+        "label": "Registrasi Tamu",
+        "value": "Formulir tamu dan gamer tag → tiket QR"
+      },
+      {
+        "label": "Check-in QR",
+        "value": "Verifikasi perangkat dan tiket 45–60 menit sebelum sesi"
+      }
+    ],
+    "event": {
+      "name": "MLBB Champions League 2026",
+      "date": "Jadwal default: Minggu, 10.00 WIB",
+      "venue": "Game Expo Arena, Jakarta / Online",
+      "status": "Jadwal default",
+      "capacity": "100 peserta",
+      "registration": "Ditutup H-2 pukul 23.59 WIB",
+      "description": "Jadwal contoh untuk MOBA 5v5. Data event terbaru dari Laravel akan menggantikan ringkasan ini secara otomatis.",
+      "source": "fallback",
+      "url": null
+    }
+  },
+  "pubg": {
+    "slug": "pubg",
+    "name": "PUBG",
+    "short_name": "PUBG",
+    "icon": "P",
+    "image": "images/games/pubg.jpg",
+    "image_alt": "Poster PUBG Battlegrounds",
+    "category": "Battle Royale",
+    "genre": "Squad Battle Royale",
+    "format": "Squad · BR",
+    "card_description": "Aksi bertahan hidup last-man-standing dengan alur pendaftaran dan check-in yang tersusun.",
+    "overview": "PUBG Mobile adalah battle royale yang menempatkan squad di ruang yang terus menyusut. Hasil akhir ditentukan oleh survival, positioning, pengelolaan loot, serta koordinasi tembak-menembak dalam enam ronde.",
+    "match_format": "Empat squad berisi 4 pemain berhadapan dengan squad lain. Tim memperoleh poin berdasarkan placing dan kill sebagai tie-break, dengan total ronde yang ditentukan panitia.",
+    "bracket": "Babak grup melibatkan 16 squad. Satu babak menggunakan single leaderboard, kemudian 8 squad teratas lolos ke final battle royale untuk menentukan poin juara dan juara utama.",
+    "rules": [
+      {
+        "title": "Susunan Tim",
+        "description": "Setiap squad beranggotakan 4 pemain aktif dan maksimal 1 pengganti yang wajib terdaftar sebelum check-in. ID akun dan perangkat dapat diverifikasi petugas."
+      },
+      {
+        "title": "Aturan Main",
+        "description": "Mengikuti mode dan patch PUBG Mobile yang berlaku. Tim dilarang masuk area yang tidak diizinkan atau menggunakan exploit kendaraan yang merusak permainan."
+      },
+      {
+        "title": "Keadilan",
+        "description": "Tidak ada kerja sama lintas squad atau teaming yang tidak dilaporkan, dan penggunaan cheat dilarang. Semua perangkat dapat sewaktu-waktu diaudit panitia."
+      },
+      {
+        "title": "Ketidakhadiran",
+        "description": "Check-in squad harus lengkap 60 menit sebelum sesi. Squad yang tidak lengkap boleh tampil dengan jumlah pemain minimum yang ditentukan."
+      }
+    ],
+    "operations": [
+      {
+        "label": "Format Tim",
+        "value": "4 pemain per squad, hingga 16 squad"
+      },
+      {
+        "label": "Estimasi Durasi",
+        "value": "3–5 jam untuk seluruh stage"
+      },
+      {
+        "label": "Registrasi Tamu",
+        "value": "Data squad dan ID akun → validasi admin"
+      },
+      {
+        "label": "Check-in QR",
+        "value": "Satu QR squad untuk seluruh anggota, 60 menit sebelum"
+      }
+    ],
+    "event": {
+      "name": "PUBG Survival Series 2026",
+      "date": "Jadwal default: Sabtu, 14.00 WIB",
+      "venue": "Game Expo Arena, Jakarta",
+      "status": "Jadwal default",
+      "capacity": "64 peserta",
+      "registration": "Ditutup H-3 pukul 23.59 WIB",
+      "description": "Format squad battle royale contoh dengan stage dan ruleset yang dapat disesuaikan melalui data event di panel admin.",
+      "source": "fallback",
+      "url": null
+    }
+  },
+  "cs-go": {
+    "slug": "cs-go",
+    "name": "CS:GO",
+    "short_name": "CS",
+    "icon": "C",
+    "image": "images/games/csgo.jpg",
+    "image_alt": "Ilustrasi dua karakter Counter-Strike",
+    "category": "Tactical FPS",
+    "genre": "5v5 Tactical FPS",
+    "format": "5v5 · FPS",
+    "card_description": "Kompetisi tembak-menembak lima-lima yang menguji strategi ketat, timing, dan kerja tim.",
+    "overview": "Counter-Strike: Global Offensive adalah tactical shooter 5v5 yang sangat kompetitif. Keunggulan datang dari aim, economy management, utilitas, dan komunikasi yang menentukan setiap clutch situation.",
+    "match_format": "Format MR12: tim pertama mencapai 13 round menang dengan selisih minimal dua round. Seri memicu overtime MR3 dengan economy reset. Playoff memakai best of 3, sedangkan grand final memakai best of 5.",
+    "bracket": "Babak play-in menyaring tim hingga 16 peserta. Quarterfinal dan semifinal berlangsung single elimination, disusuri grand final best of 5. Bronze match menentukan peringkat ketiga.",
+    "rules": [
+      {
+        "title": "Susunan Tim",
+        "description": "5 pemain utama dan maksimal 1 cadangan per tim. Pergantian hanya dapat dilakukan sebelum warm-up dimulai atau pada technical pause yang disetujui."
+      },
+      {
+        "title": "Aturan Main",
+        "description": "Competitive settings dan map pool ditentukan panitia. Kedua tim wajib memasang kamera. Durasi dan freeze time mengikuti aturan competitive."
+      },
+      {
+        "title": "Keadilan",
+        "description": "Dilarang menggunakan cheat, stream sniping, exploit, atau bantuan dari luar. Seluruh match dapat ditinjau panels wasit."
+      },
+      {
+        "title": "Ketidakhadiran",
+        "description": "Check-in maksimal 15 menit sebelum jadwal. Tim yang tidak hadir diberikan walkover dan tidak dapat mengikuti babak berikutnya."
+      }
+    ],
+    "operations": [
+      {
+        "label": "Format Tim",
+        "value": "5 pemain + 1 cadangan per tim"
+      },
+      {
+        "label": "Estimasi Durasi",
+        "value": "5–7 jam: play-in, playoffs, dan final"
+      },
+      {
+        "label": "Registrasi Tamu",
+        "value": "Profil tim dan ID → persetujuan admin → tiket"
+      },
+      {
+        "label": "Check-in QR",
+        "value": "Scan tiket tim dan verifikasi perangkat sebelum warm-up"
+      }
+    ],
+    "event": {
+      "name": "CS:GO Continental Clash 2026",
+      "date": "Jadwal default: Minggu, 14.00 WIB",
+      "venue": "Game Expo Arena, Jakarta",
+      "status": "Jadwal default",
+      "capacity": "80 peserta",
+      "registration": "Ditutup H-2 pukul 23.59 WIB",
+      "description": "Turnamen tactical FPS contoh yang memakai data jadwal dan venue terbaru dari event manager.",
+      "source": "fallback",
+      "url": null
+    }
+  }
+}

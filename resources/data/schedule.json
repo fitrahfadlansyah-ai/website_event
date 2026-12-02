@@ -1,0 +1,188 @@
+{
+  "_meta": {
+    "note": "Jadwal event Game Expo. Struktur mengikuti referensi visual halaman Rundown dengan penamaan JADWAL. Perbarui field jam, judul sesi, dan detail sebelum dipublikasikan.",
+    "event": {
+      "name": "GAME EXPO",
+      "edition": "2026",
+      "date": "16-17 JAN 2026",
+      "location": "GAME EXPO ARENA - JAKARTA"
+    },
+    "poster": "images/poster-jadwal.jpg"
+  },
+  "days": [
+    {
+      "label": "DAY 1",
+      "date": "JUM'AT · 16 JAN 2026",
+      "theme": "pink",
+      "sessions": [
+        {
+          "start": "10.00",
+          "end": "10.30",
+          "title": "OPENING BY MC",
+          "detail": "Sambutan panitia, pembawa acara, dan pembuka resmi Game Expo 2026.",
+          "duration": "30 MNT",
+          "variant": "dashed"
+        },
+        {
+          "start": "10.30",
+          "end": "11.15",
+          "title": "VALORANT · ELIMINATION ROUND",
+          "detail": "Penyisihan Valorant · 8 tim, format best of 3 dengan caster resmi.",
+          "duration": "45 MNT",
+          "branch": "VALORANT"
+        },
+        {
+          "start": "11.15",
+          "end": "12.00",
+          "title": "MOBILE LEGENDS · GROUP STAGE",
+          "detail": "Babak grup Mobile Legends Bang Bang · 6 tim, kualifikasi upper bracket.",
+          "duration": "45 MNT",
+          "branch": "MOBILE LEGENDS"
+        },
+        {
+          "start": "12.00",
+          "end": "12.30",
+          "title": "PUBG · CHECK-IN & WARM UP",
+          "detail": "Verifikasi peserta, briefing papan PUBG, dan preparation match.",
+          "duration": "30 MNT",
+          "branch": "PUBG"
+        },
+        {
+          "start": "12.30",
+          "end": "13.15",
+          "title": "PUBG · BATTLE ROYALE FINAL",
+          "detail": "Final battle royale PUBG · 16 tim, satu juara tunggal di arena.",
+          "duration": "45 MNT",
+          "branch": "PUBG"
+        },
+        {
+          "start": "13.15",
+          "end": "14.00",
+          "title": "SESI TAMU · LIVE COMMENTARY",
+          "detail": "Komentar langsung laga VALORANT bersama bintang tamu dan analisis live.",
+          "duration": "45 MNT",
+          "branch": "GUEST"
+        },
+        {
+          "start": "14.00",
+          "end": "14.45",
+          "title": "CS:GO · UPPER BRACKET SEMIFINAL",
+          "detail": "Semifinal Counter-Strike · best of 3 menuju grand final.",
+          "duration": "45 MNT",
+          "branch": "CS:GO"
+        },
+        {
+          "start": "14.45",
+          "end": "15.30",
+          "title": "VALORANT · UPPER BRACKET FINAL",
+          "detail": "Pertandingan perebutan peringkat pertama VALORANT di main stage.",
+          "duration": "45 MNT",
+          "branch": "VALORANT"
+        },
+        {
+          "start": "15.30",
+          "end": "16.00",
+          "title": "FUN COMPETITION · FAN CHALLENGE",
+          "detail": "Kuis pengetahuan game dan mini game penonton, hadiah merchandise.",
+          "duration": "30 MNT",
+          "branch": "FUN"
+        },
+        {
+          "start": "16.00",
+          "end": "16.30",
+          "title": "CLOSING BY MC",
+          "detail": "Penutupan hari pertama dan pengumuman bracket hari kedua.",
+          "duration": "30 MNT",
+          "variant": "dashed"
+        }
+      ]
+    },
+    {
+      "label": "DAY 2",
+      "date": "SABTU · 17 JAN 2026",
+      "theme": "orange",
+      "sessions": [
+        {
+          "start": "10.00",
+          "end": "10.30",
+          "title": "OPENING BY MC",
+          "detail": "Pembukaan hari kedua, recap highlight, dan pengingat aturan arena.",
+          "duration": "30 MNT",
+          "variant": "dashed"
+        },
+        {
+          "start": "10.30",
+          "end": "11.15",
+          "title": "MOBILE LEGENDS · UPPER BRACKET FINAL",
+          "detail": "Pertandingan semifinal Mobile Legends · best of 3.",
+          "duration": "45 MNT",
+          "branch": "MOBILE LEGENDS"
+        },
+        {
+          "start": "11.15",
+          "end": "12.00",
+          "title": "PUBG · FINAL ROUND",
+          "detail": "Babak penentu juara PUBG dengan mekanisme zona akhir.",
+          "duration": "45 MNT",
+          "branch": "PUBG"
+        },
+        {
+          "start": "12.00",
+          "end": "12.30",
+          "title": "CS:GO · GRAND FINAL",
+          "detail": "Final Counter-Strike · best of 5 dengan komisaris papan wasit.",
+          "duration": "30 MNT",
+          "branch": "CS:GO"
+        },
+        {
+          "start": "12.30",
+          "end": "13.15",
+          "title": "SESI TAMU · MEET & GREET",
+          "detail": "Temu bintang tamu, signing session, dan dokumentasi resmi di photo booth.",
+          "duration": "45 MNT",
+          "branch": "GUEST"
+        },
+        {
+          "start": "13.15",
+          "end": "14.00",
+          "title": "VALORANT · GRAND FINAL",
+          "detail": "Pertandingan final VALORANT · best of 5 perebutan juara utama.",
+          "duration": "45 MNT",
+          "branch": "VALORANT"
+        },
+        {
+          "start": "14.00",
+          "end": "14.45",
+          "title": "FUN COMPETITION · MINI GAME & QUIZ",
+          "detail": "Lomba cepat dan kuis sponsor bersama penonton yang hadir on-site.",
+          "duration": "45 MNT",
+          "branch": "FUN"
+        },
+        {
+          "start": "14.45",
+          "end": "15.30",
+          "title": "MOBILE LEGENDS · GRAND FINAL",
+          "detail": "Final Mobile Legends · perebutan gelar juara cabang MOBA.",
+          "duration": "45 MNT",
+          "branch": "MOBILE LEGENDS"
+        },
+        {
+          "start": "15.30",
+          "end": "16.00",
+          "title": "PUBG · AWARD CEREMONY",
+          "detail": "Serah terima piala, dokumentasi karya tim, dan foto tim juara.",
+          "duration": "30 MNT",
+          "branch": "PUBG"
+        },
+        {
+          "start": "16.00",
+          "end": "16.30",
+          "title": "CLOSING BY MC",
+          "detail": "Penutupan acara, serah terima penghargaan, dan salam perpisahan.",
+          "duration": "30 MNT",
+          "variant": "dashed"
+        }
+      ]
+    }
+  ]
+}
